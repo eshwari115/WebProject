@@ -1,0 +1,15 @@
+* text=auto
+
+# Code files
+*.html text
+*.css text
+*.js text
+*.py text
+
+# Binary files (no warnings)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.svg -text
+*.avif -text
+*.gif -text
